@@ -1,7 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>John Pash</title>
-<p>John Pash</p>
+<meta name="description" content="John Pash, web developer in London. Putting art on the internet since 2001.">
+<meta name="theme-color" content="#ffe500">
+<link rel="icon" href="/favicon.ico">
+<link rel="preload" href="/assets/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+<main>
+
+<section class="sheet hero">
+  <i class="dots d1"></i><i class="dots d2"></i><i class="dots d3"></i>
+  <h1 class="big" data-h=".375" data-disc><span class="ln">John</span> <span class="ln">Pash</span></h1>
+  <p class="say">I’m a web developer in London. I’ve been putting art on the internet since 2001.</p>
+</section>
+
+<section class="career" aria-label="Career">
+  <div class="stage">
+    <article class="sheet pull">
+      <i class="dots"></i>
+      <h2 class="big" data-h=".5"><span class="ln">Intern</span></h2>
+      <p class="say">2001, EasyArt. I started as the intern and stayed for thirteen years.</p>
+    </article>
+    <article class="sheet pull">
+      <i class="dots"></i>
+      <h2 class="big" data-h=".5"><span class="ln">Lead</span></h2>
+      <p class="say">2014, WorldGallery. The competition, until the two companies merged.</p>
+    </article>
+    <article class="sheet pull">
+      <i class="dots"></i>
+      <h2 class="big" data-h=".5" data-disc><span class="ln">CTO</span></h2>
+      <p class="say">2017 to now, King &amp; McGaw. Art prints, sent all over the world.</p>
+    </article>
+  </div>
+</section>
+
+<section class="sheet robots">
+  <h2 class="big" data-h=".24"><span class="ln">I used to</span> <span class="ln">break</span> <span class="ln">robots</span></h2>
+  <div class="row">
+    <p class="say">They dispensed medication. My job was to cause chaos until something gave.</p>
+    <button class="btn chaos" type="button">Cause chaos</button>
+  </div>
+</section>
+
+<section class="sheet makes">
+  <h2 class="big" data-h=".34"><span class="ln">Now I</span> <span class="ln">build</span></h2>
+  <p class="say">The front, the back and the servers underneath.</p>
+</section>
+<section class="tape" aria-label="What I build with">
+  <ul><li>Ruby</li><li>Rails</li><li>Elixir</li><li>Phoenix</li></ul>
+  <ul><li>JavaScript</li><li>TypeScript</li><li>PHP</li></ul>
+  <ul><li>Vue</li><li>React</li><li>Tailwind</li></ul>
+  <ul><li>Postgres</li><li>Redis</li><li>Elasticsearch</li></ul>
+</section>
+
+<section class="sheet melody">
+  <svg class="stave" viewBox="0 0 2400 600" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <div class="notes" aria-hidden="true"><svg class="note" viewBox="0 0 60 120"><ellipse cx="22" cy="100" rx="21" ry="15" transform="rotate(-20 22 100)"/><path d="M37 95V8Q42 32 58 44"/></svg><svg class="note" viewBox="0 0 60 120"><ellipse cx="22" cy="100" rx="21" ry="15" transform="rotate(-20 22 100)"/><path d="M37 95V8Q42 32 58 44"/></svg><svg class="note" viewBox="0 0 60 120"><ellipse cx="22" cy="100" rx="21" ry="15" transform="rotate(-20 22 100)"/><path d="M37 95V8Q42 32 58 44"/></svg><svg class="note" viewBox="0 0 60 120"><ellipse cx="22" cy="100" rx="21" ry="15" transform="rotate(-20 22 100)"/><path d="M37 95V8Q42 32 58 44"/></svg><svg class="note" viewBox="0 0 60 120"><ellipse cx="22" cy="100" rx="21" ry="15" transform="rotate(-20 22 100)"/><path d="M37 95V8Q42 32 58 44"/></svg></div>
+  <h2 class="big" data-h=".32" data-disc><span class="ln">Melody</span><span class="ln">Desk</span></h2>
+  <div class="row">
+    <p class="say">I run this one. It handles lessons, practice and billing for music teachers in the UK.</p>
+    <a class="btn" href="https://melodydesk.com">Visit MelodyDesk</a>
+  </div>
+</section>
+
+<section class="sheet paris">
+  <svg class="ring" viewBox="-100 -100 200 200" aria-hidden="true">
+    <defs><path id="c" d="M0 78A78 78 0 1 1 .01 78"/></defs>
+    <text><textPath href="#c" textLength="484">20+ countries ✺ 30+ states ✺ </textPath></text>
+  </svg>
+  <h2 class="big" data-h=".46"><span class="ln">Paris</span></h2>
+  <p class="say">I left the US for Europe in 2000 and lived here for six years. My French is still at beginner level. I’ve also seen 20+ countries and 30+ US states.</p>
+</section>
+
+<section class="sheet hello">
+  <i class="dots d1"></i><i class="dots d2"></i>
+  <h2 class="big" data-h=".34" data-disc><span class="ln">Say</span> <span class="ln">hello</span></h2>
+  <nav aria-label="Contact">
+    <a href="mailto:john@johnpash.com">Email</a>
+    <a href="https://github.com/johnpash">GitHub</a>
+    <a href="/cv/">CV</a>
+  </nav>
+</section>
+
+</main>
+<button class="btn press" type="button" hidden>Stop the press</button>
+</body>
 </html>
