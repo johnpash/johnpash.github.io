@@ -131,10 +131,6 @@ html:not(.js) .chaos { display: none; }
 @keyframes cross { to { left: -20vh; } }
 @keyframes bob { from { transform: translateY(-5vh) rotate(-14deg); } to { transform: translateY(5vh) rotate(14deg); } }
 
-/* ---- Paris ---- */
-.ring { position: absolute; width: 122vmin; height: 122vmin; left: calc(50% - 61vmin); top: calc(50% - 61vmin); mix-blend-mode: multiply; animation: spin 40s linear infinite; }
-.ring text { font-weight: 900; font-size: 25px; text-transform: uppercase; fill: var(--p1); transition: fill 1.4s; }
-
 /* ---- Contact ---- */
 .hello nav { position: relative; display: flex; flex-wrap: wrap; gap: .1em .45em; font-size: clamp(3rem, 8.5vw, 9rem); font-weight: 900; line-height: 1.05; }
 .hello a { background: var(--bg); transition: background-color 1.4s; padding: 0 .1em .08em; margin-left: -.1em; color: var(--ink); text-decoration-thickness: .07em; text-underline-offset: .1em; font-stretch: 75%; transition: font-stretch .35s, background-color 1.4s; }
@@ -147,7 +143,6 @@ html:not(.js) .chaos { display: none; }
   .hero, .hello { padding-bottom: 84px; }
   .hero .d1 { --s: 90vmax; left: -46vmax; top: -34vmax; }
   .hello nav { flex-direction: column; align-items: start; font-size: 3.4rem; }
-  .ring { width: 104vmax; height: 104vmax; left: calc(50% - 52vmax); top: calc(50% - 52vmax); }
 }
 @media (prefers-reduced-motion: reduce) {
   .js .career { height: auto; }
